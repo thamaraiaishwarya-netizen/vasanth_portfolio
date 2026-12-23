@@ -1,0 +1,2 @@
+# No third-party Python dependencies are required.
+# api/index.py uses only the Python standard library (http.server, json, re, smtplib, email.message, ssl).
